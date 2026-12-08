@@ -837,6 +837,55 @@ const D={
    "img": "img/smoked-negroni.svg"
   },
   {
+   "id": "yellow-negroni",
+   "name": "Yellow Negroni",
+   "desc": "A bright, lemony, gentler twist on the Negroni (inspired by Callum Coles's Yellow Negroni).",
+   "group": "Negronis",
+   "tags": [
+    "Light",
+    "Citrus"
+   ],
+   "spirit": "Gin",
+   "kicker": "Negroni · Gin",
+   "meta": "Gin",
+   "glass": "Rocks glass, large ice cube",
+   "garnish": "Lemon twist",
+   "ingredients": [
+    "30 ml Edinburgh Gin The Classic",
+    "30 ml Zanin Limoncello",
+    "25 ml extra dry vermouth",
+    "5 ml sugar syrup"
+   ],
+   "steps": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain over a large ice cube in a rocks glass.",
+    "Express the lemon twist over the top and drop it in."
+   ],
+   "rows": [
+    [
+     "Style",
+     "Negroni"
+    ],
+    [
+     "Spirit",
+     "Gin"
+    ],
+    [
+     "Glass",
+     "Rocks glass, large ice cube"
+    ],
+    [
+     "Garnish",
+     "Lemon twist"
+    ],
+    [
+     "Flavour",
+     "Light, Citrus"
+    ]
+   ],
+   "img": "img/yellow-negroni.svg"
+  },
+  {
    "id": "aperol-negroni",
    "name": "Aperol Negroni",
    "desc": "A lighter, sweeter Negroni made with Aperol and a little Campari.",
@@ -1771,7 +1820,7 @@ sg.addEventListener('pointerdown',e=>{const li=e.target.closest('li');if(li){e.p
 qi.addEventListener('blur',()=>setTimeout(()=>{sg.classList.remove('open');gh.innerHTML=''},150));
 qi.addEventListener('focus',ac);
 bar();render();
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=71c28df6',{scope:'../'}).catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=99cb82ac',{scope:'../'}).catch(()=>{}));
 </script>
 </body>
 </html>
