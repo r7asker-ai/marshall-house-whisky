@@ -1689,6 +1689,101 @@ const D={
     ]
    ],
    "img": "img/carajillo.svg"
+  },
+  {
+   "id": "coffee-rum-amarula",
+   "name": "Coffee Rum & Amarula",
+   "desc": "A rich, velvety after-dinner coffee cocktail combining coffee rum, Amarula and espresso under a silky cream float.",
+   "group": "After-Dinner",
+   "tags": [
+    "Coffee",
+    "Rich",
+    "Sweet"
+   ],
+   "spirit": "Coffee rum",
+   "kicker": "Coffee rum",
+   "meta": "Coffee rum",
+   "glass": "Rocks glass, large ice cube",
+   "garnish": "Cocoa powder or grated nutmeg",
+   "ingredients": [
+    "35 ml coffee rum",
+    "25 ml Amarula",
+    "30 ml fresh espresso (cooled slightly)",
+    "20 ml cream",
+    "2 dashes Angostura Cocoa bitters (optional)"
+   ],
+   "steps": [
+    "Pull a fresh espresso and let it cool slightly.",
+    "Add coffee rum, Amarula, cooled espresso and cocoa bitters to a shaker with ice and shake hard for 15 seconds.",
+    "Strain into a chilled rocks glass over a large ice cube.",
+    "Gently float the cream over the back of a spoon (or shake it in with the rest for a uniform texture).",
+    "Finish with a light dusting of cocoa powder or grated nutmeg."
+   ],
+   "rows": [
+    [
+     "Spirit",
+     "Coffee rum"
+    ],
+    [
+     "Glass",
+     "Rocks glass, large ice cube"
+    ],
+    [
+     "Garnish",
+     "Cocoa powder or grated nutmeg"
+    ],
+    [
+     "Flavour",
+     "Coffee, Rich, Sweet"
+    ]
+   ],
+   "img": "img/coffee-rum-amarula.svg"
+  },
+  {
+   "id": "vanilla-43-cream",
+   "name": "Vanilla 43 Cream",
+   "desc": "A smooth, creamy vanilla dessert cocktail pairing crisp white rum with Licor 43 and Amarula.",
+   "group": "After-Dinner",
+   "tags": [
+    "Sweet",
+    "Rich",
+    "Creamy"
+   ],
+   "spirit": "Light rum",
+   "kicker": "Light rum",
+   "meta": "Light rum",
+   "glass": "Rocks glass, large ice cube",
+   "garnish": "Grated nutmeg or cinnamon",
+   "ingredients": [
+    "35 ml Bacardi Carta Blanca",
+    "25 ml Licor 43",
+    "25 ml Amarula",
+    "25 ml cream"
+   ],
+   "steps": [
+    "Shake all ingredients hard with plenty of ice until thoroughly chilled.",
+    "Strain into a chilled rocks glass over a large ice cube.",
+    "Finish with a pinch of grated nutmeg or cinnamon."
+   ],
+   "rows": [
+    [
+     "Spirit",
+     "Light rum"
+    ],
+    [
+     "Glass",
+     "Rocks glass, large ice cube"
+    ],
+    [
+     "Garnish",
+     "Grated nutmeg or cinnamon"
+    ],
+    [
+     "Flavour",
+     "Sweet, Rich, Creamy"
+    ]
+   ],
+   "img": "img/vanilla-43-cream.svg"
   }
  ],
  "filters": [
@@ -1709,7 +1804,8 @@ const D={
     "Limoncello",
     "Elderflower",
     "Vodka",
-    "Liqueur"
+    "Liqueur",
+    "Coffee rum"
    ]
   },
   {
@@ -1820,7 +1916,7 @@ sg.addEventListener('pointerdown',e=>{const li=e.target.closest('li');if(li){e.p
 qi.addEventListener('blur',()=>setTimeout(()=>{sg.classList.remove('open');gh.innerHTML=''},150));
 qi.addEventListener('focus',ac);
 bar();render();
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=99cb82ac',{scope:'../'}).catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=c85be3ab',{scope:'../'}).catch(()=>{}));
 </script>
 </body>
 </html>
