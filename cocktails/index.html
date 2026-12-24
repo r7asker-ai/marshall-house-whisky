@@ -641,6 +641,55 @@ const D={
    "img": "img/classic-negroni.svg"
   },
   {
+   "id": "glasgow-negroni",
+   "name": "Glasgow Negroni",
+   "desc": "A Glasgow twist on the Classic Negroni, swapping sweet vermouth for Buckfast's rich, herbal fortified wine.",
+   "group": "Negronis",
+   "tags": [
+    "Bitter",
+    "Rich",
+    "Strong"
+   ],
+   "spirit": "Gin",
+   "kicker": "Negroni · Gin",
+   "meta": "Gin",
+   "glass": "Rocks glass, large ice cube",
+   "garnish": "Orange peel",
+   "ingredients": [
+    "30 ml Edinburgh Gin The Classic",
+    "25 ml Campari",
+    "30 ml Buckfast"
+   ],
+   "steps": [
+    "Add gin, Campari and Buckfast to a mixing glass with ice and stir for 20–25 seconds until chilled.",
+    "Strain into a rocks glass over a large ice cube.",
+    "Express an orange peel over the top and drop it in."
+   ],
+   "rows": [
+    [
+     "Style",
+     "Negroni"
+    ],
+    [
+     "Spirit",
+     "Gin"
+    ],
+    [
+     "Glass",
+     "Rocks glass, large ice cube"
+    ],
+    [
+     "Garnish",
+     "Orange peel"
+    ],
+    [
+     "Flavour",
+     "Bitter, Rich, Strong"
+    ]
+   ],
+   "img": "img/glasgow-negroni.svg"
+  },
+  {
    "id": "boulevardier",
    "name": "Boulevardier",
    "desc": "The whisky Negroni: richer, rounder and warming.",
@@ -853,8 +902,7 @@ const D={
    "ingredients": [
     "30 ml Edinburgh Gin The Classic",
     "30 ml Zanin Limoncello",
-    "25 ml extra dry vermouth",
-    "5 ml sugar syrup"
+    "30 ml bianco vermouth"
    ],
    "steps": [
     "Stir all ingredients with ice for 30 seconds.",
@@ -1649,6 +1697,50 @@ const D={
    "img": "img/smoked-chocolate-manhattan.svg"
   },
   {
+   "id": "glasgow-manhattan",
+   "name": "Glasgow Manhattan",
+   "desc": "A Glasgow take on the Manhattan: Woodford Reserve bourbon stirred with Buckfast in place of sweet vermouth and Angostura bitters.",
+   "group": "After-Dinner",
+   "tags": [
+    "Strong",
+    "Rich"
+   ],
+   "spirit": "Bourbon",
+   "kicker": "Bourbon",
+   "meta": "Bourbon",
+   "glass": "Coupe, chilled (or rocks glass)",
+   "garnish": "Maraschino cherry",
+   "ingredients": [
+    "50 ml Woodford Reserve",
+    "25 ml Buckfast",
+    "2 dashes Angostura Aromatic bitters"
+   ],
+   "steps": [
+    "Stir Woodford Reserve, Buckfast and Angostura bitters over ice for 25–30 seconds until well chilled.",
+    "Strain into a chilled coupe or rocks glass.",
+    "Garnish with a maraschino cherry."
+   ],
+   "rows": [
+    [
+     "Spirit",
+     "Bourbon"
+    ],
+    [
+     "Glass",
+     "Coupe, chilled (or rocks glass)"
+    ],
+    [
+     "Garnish",
+     "Maraschino cherry"
+    ],
+    [
+     "Flavour",
+     "Strong, Rich"
+    ]
+   ],
+   "img": "img/glasgow-manhattan.svg"
+  },
+  {
    "id": "godfather",
    "name": "Godfather",
    "desc": "Just whisky and amaretto over ice: smooth, nutty and strong.",
@@ -1899,6 +1991,7 @@ const D={
     "Aperol",
     "Limoncello",
     "Elderflower",
+    "Bourbon",
     "Vodka",
     "Liqueur",
     "Coffee rum"
@@ -2012,7 +2105,7 @@ sg.addEventListener('pointerdown',e=>{const li=e.target.closest('li');if(li){e.p
 qi.addEventListener('blur',()=>setTimeout(()=>{sg.classList.remove('open');gh.innerHTML=''},150));
 qi.addEventListener('focus',ac);
 bar();render();
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=48638425',{scope:'../'}).catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=1e635375',{scope:'../'}).catch(()=>{}));
 </script>
 </body>
 </html>
