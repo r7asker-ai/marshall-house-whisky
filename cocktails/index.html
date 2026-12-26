@@ -1131,6 +1131,56 @@ const D={
    "img": "img/americano.svg"
   },
   {
+   "id": "munich-negroni-western-style",
+   "name": "Munich Negroni Western Style",
+   "desc": "A nutty, bittersweet hazelnut riff on a Boulevardier and Negroni, created by Mauro Mahjoub in Munich.",
+   "group": "Negronis",
+   "tags": [
+    "Nutty",
+    "Bitter",
+    "Rich"
+   ],
+   "spirit": "Bourbon",
+   "kicker": "Negroni · Bourbon",
+   "meta": "Bourbon",
+   "glass": "Rocks glass, ice",
+   "garnish": "Orange wheel, and a square of dark chocolate if available",
+   "ingredients": [
+    "20 ml Woodford Reserve",
+    "20 ml Campari",
+    "20 ml Frangelico",
+    "10 ml Cinzano Rosso (sweet vermouth)"
+   ],
+   "steps": [
+    "Add Woodford Reserve, Campari, Frangelico and Cinzano Rosso to a mixing glass with ice and stir for 20–25 seconds until chilled.",
+    "Strain into a rocks glass over ice.",
+    "Garnish with an orange wheel (and a square of dark chocolate if available)."
+   ],
+   "rows": [
+    [
+     "Style",
+     "Negroni"
+    ],
+    [
+     "Spirit",
+     "Bourbon"
+    ],
+    [
+     "Glass",
+     "Rocks glass, ice"
+    ],
+    [
+     "Garnish",
+     "Orange wheel, and a square of dark chocolate if available"
+    ],
+    [
+     "Flavour",
+     "Nutty, Bitter, Rich"
+    ]
+   ],
+   "img": "img/munich-negroni-western-style.svg"
+  },
+  {
    "id": "whisky-sour",
    "name": "Whisky Sour",
    "desc": "Whisky, fresh lemon and a silky egg-white foam dotted with bitters.",
@@ -1650,6 +1700,52 @@ const D={
    "img": "img/pina-colada.svg"
   },
   {
+   "id": "italian-sun",
+   "name": "Italian Sun",
+   "desc": "A bright, zesty Italian twist blending crisp Sauvignon Blanc and limoncello with toasted hazelnut.",
+   "group": "Long & Fruity",
+   "tags": [
+    "Citrus",
+    "Fruity",
+    "Nutty"
+   ],
+   "spirit": "Sauvignon Blanc",
+   "kicker": "Sauvignon Blanc",
+   "meta": "Sauvignon Blanc",
+   "glass": "Coupe or martini glass, chilled",
+   "garnish": "Lemon twist",
+   "ingredients": [
+    "60 ml Villa Maria Sauvignon Blanc",
+    "45 ml Zanin Limoncello",
+    "22.5 ml Frangelico",
+    "15 ml fresh lemon juice"
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with plenty of ice and shake hard until well chilled.",
+    "Fine strain into a chilled coupe or martini glass.",
+    "Express a lemon peel over the top and drop it in."
+   ],
+   "rows": [
+    [
+     "Spirit",
+     "Sauvignon Blanc"
+    ],
+    [
+     "Glass",
+     "Coupe or martini glass, chilled"
+    ],
+    [
+     "Garnish",
+     "Lemon twist"
+    ],
+    [
+     "Flavour",
+     "Citrus, Fruity, Nutty"
+    ]
+   ],
+   "img": "img/italian-sun.svg"
+  },
+  {
    "id": "smoked-chocolate-manhattan",
    "name": "Smoked Chocolate Manhattan",
    "desc": "A Manhattan deepened with chocolate bitters and a whisper of smoke.",
@@ -1985,13 +2081,14 @@ const D={
     "Gin",
     "Prosecco",
     "Campari",
+    "Bourbon",
     "Amaretto",
     "Tequila",
     "Light rum",
     "Aperol",
     "Limoncello",
     "Elderflower",
-    "Bourbon",
+    "Sauvignon Blanc",
     "Vodka",
     "Liqueur",
     "Coffee rum"
@@ -2105,7 +2202,7 @@ sg.addEventListener('pointerdown',e=>{const li=e.target.closest('li');if(li){e.p
 qi.addEventListener('blur',()=>setTimeout(()=>{sg.classList.remove('open');gh.innerHTML=''},150));
 qi.addEventListener('focus',ac);
 bar();render();
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=24f66ff2',{scope:'../'}).catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=27ca99bf',{scope:'../'}).catch(()=>{}));
 </script>
 </body>
 </html>
