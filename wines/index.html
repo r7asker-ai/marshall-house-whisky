@@ -309,46 +309,6 @@ const D={
    "img": "img/louis-couturier-cremant-rose.svg"
   },
   {
-   "id": "rocca-alata-valpolicella",
-   "name": "Rocca Alata Valpolicella",
-   "desc": "Soft and fruity, with ripe cherry, blueberry and a touch of vanilla.",
-   "type": "Red",
-   "tags": [
-    "Red",
-    "Light to medium-bodied red"
-   ],
-   "style": "Light to medium-bodied red",
-   "kicker": "Light to medium-bodied red",
-   "meta": "Corvina, Corvinone, Rondinella · Italy · 12.5%",
-   "rows": [
-    [
-     "Type",
-     "Red"
-    ],
-    [
-     "Grape",
-     "Corvina, Corvinone, Rondinella"
-    ],
-    [
-     "Region",
-     "Italy (Veneto)"
-    ],
-    [
-     "Style",
-     "Light to medium-bodied red"
-    ],
-    [
-     "Strength",
-     "12.5%"
-    ],
-    [
-     "Tasting",
-     "Soft and fruity, with ripe cherry, blueberry and a touch of vanilla."
-    ]
-   ],
-   "img": "img/rocca-alata-valpolicella.svg"
-  },
-  {
    "id": "three-mills-mulled",
    "name": "Three Mills Mulled Wine",
    "desc": "Warming red wine with cinnamon, clove and orange. Served warm.",
@@ -387,6 +347,46 @@ const D={
     ]
    ],
    "img": "img/three-mills-mulled.svg"
+  },
+  {
+   "id": "villa-maria-private-bin-sauvignon-blanc",
+   "name": "Villa Maria Private Bin Sauvignon Blanc Marlborough 2026",
+   "desc": "Crisp and zesty, with passionfruit, gooseberry, fresh lime and a herbaceous lift.",
+   "type": "White",
+   "tags": [
+    "White",
+    "Dry white"
+   ],
+   "style": "Dry white",
+   "kicker": "Dry white",
+   "meta": "Sauvignon Blanc · New Zealand · 12%",
+   "rows": [
+    [
+     "Type",
+     "White"
+    ],
+    [
+     "Grape",
+     "Sauvignon Blanc"
+    ],
+    [
+     "Region",
+     "New Zealand (Marlborough)"
+    ],
+    [
+     "Style",
+     "Dry white"
+    ],
+    [
+     "Strength",
+     "12%"
+    ],
+    [
+     "Tasting",
+     "Crisp and zesty, with passionfruit, gooseberry, fresh lime and a herbaceous lift."
+    ]
+   ],
+   "img": "img/villa-maria-private-bin-sauvignon-blanc.svg"
   }
  ],
  "filters": [
@@ -395,6 +395,7 @@ const D={
    "label": "Type",
    "values": [
     "Red",
+    "White",
     "Rosé",
     "Sparkling",
     "Mulled"
@@ -479,7 +480,7 @@ sg.addEventListener('pointerdown',e=>{const li=e.target.closest('li');if(li){e.p
 qi.addEventListener('blur',()=>setTimeout(()=>{sg.classList.remove('open');gh.innerHTML=''},150));
 qi.addEventListener('focus',ac);
 bar();render();
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=1e635375',{scope:'../'}).catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('../sw.js?v=d1c194ca',{scope:'../'}).catch(()=>{}));
 </script>
 </body>
 </html>
